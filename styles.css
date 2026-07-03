@@ -60,12 +60,12 @@ h1, h2, h3, .wordmark { font-family: 'Bricolage Grotesque', sans-serif; }
   position: absolute; inset: 0;
   background: linear-gradient(180deg, rgba(12,12,13,0.5) 0%, rgba(12,12,13,0.3) 42%, rgba(12,12,13,0.92) 88%);
 }
+/* Filigrane en SVG inline (pas de texte réel : ne dépend d'aucune police, ne capte pas le LCP au swap) */
 .hero-n1 {
   position: absolute; z-index: -1; right: -3%; top: 5%;
-  font-family: 'Bricolage Grotesque', Arial, sans-serif; font-weight: 800;
-  font-size: clamp(170px, 40vw, 430px); line-height: 1;
-  color: transparent; -webkit-text-stroke: 1px rgba(245, 244, 240, 0.15);
-  user-select: none; font-synthesis: none;
+  width: clamp(220px, 52vw, 560px); aspect-ratio: 2 / 1;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 200'%3E%3Ctext x='8' y='165' font-family='Arial Black, Arial, sans-serif' font-weight='800' font-size='170' fill='none' stroke='rgba(245,244,240,0.15)' stroke-width='1.6'%3EN%C2%B01%3C/text%3E%3C/svg%3E") no-repeat center / contain;
+  user-select: none; pointer-events: none;
 }
 .hero-inner { max-width: 640px; }
 .late-badge {
